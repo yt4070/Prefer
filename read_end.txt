@@ -1,0 +1,5 @@
+GetSettings completed successfully
+Start time: 23:10 2026年6月3日
+End time: 23:10 2026年6月3日
+Output file: G:\マイドライブ\DaVinci\Autohotkey\Prefer\LAPTOP-IRPI618B_Resolve_環境設定.txt
+PC name: LAPTOP-IRPI618B

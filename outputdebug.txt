@@ -1,0 +1,587 @@
+[23:49 2025年10月31日] 設定適用を開始します。リファレンスファイル: G:\マイドライブ\DaVinci\Autohotkey\Prefer\Resolve_環境設定_Ref.txt
+[23:49 2025年10月31日] セクション切り替え: システム -> QQ/Q2
+[23:49 2025年10月31日] セクション切り替え: メモリー＆GPU -> QQ/QqQ87
+[23:49 2025年10月31日] Text  対象　　　: システムメモリー	Path: QQ/QqQQRRQRQ/QQK
+[23:49 2025年10月31日] Text  現在値　　: 'システムメモリー' 目標値: 'システムメモリー' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 31.4 GB	Path: QQ/QqQQRRQRQ/QQKq
+[23:49 2025年10月31日] Text  現在値　　: '31.4 GB' 目標値: '31.4 GB' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQKq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: Resolveのメモリー使用を制限	Path: QQ/QqQQRRQRQ/QQKr
+[23:49 2025年10月31日] Text  現在値　　: 'Resolveのメモリー使用を制限' 目標値: 'Resolveのメモリー使用を制限' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQKr (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 23.5 GB	Path: QQ/QqQQRRQRQ/QQQK
+[23:49 2025年10月31日] Text  現在値　　: '23.5 GB' 目標値: '23.5 GB' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQQK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: Fusionのメモリーキャッシュを制限	Path: QQ/QqQQRRQRQ/QQK/
+[23:49 2025年10月31日] Text  現在値　　: 'Fusionのメモリーキャッシュを制限' 目標値: 'Fusionのメモリーキャッシュを制限' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 17.7 GB	Path: QQ/QqQQRRQRQ/QQQ/K
+[23:49 2025年10月31日] Text  現在値　　: '17.7 GB' 目標値: '17.7 GB' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQQ/K (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: GPU処理モード	Path: QQ/QqQQRRQR/Q/QQK/
+[23:49 2025年10月31日] Text  現在値　　: 'GPU処理モード' 目標値: 'GPU処理モード' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QQK/ (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQR/Q/QQQ/3 -> CUDA
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QQQ/2 (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QQ2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: GPU選択	Path: QQ/QqQQRRQR/Q/QQK
+[23:49 2025年10月31日] Text  現在値　　: 'GPU選択' 目標値: 'GPU選択' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QQK (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QQ2 (既に目標状態: 1)
+[23:49 2025年10月31日] セクション切り替え: メディアストレージ -> QQ/QqQ87q
+[23:49 2025年10月31日] Text  対象　　　: 1メディアストレージロケーション	Path: QQ/QqQQRRQRQ/QRQQ/K
+[23:49 2025年10月31日] Text  現在値　　: '1メディアストレージロケーション' 目標値: '1メディアストレージロケーション' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQQ/K (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 上のリストの最初のメディアストレージロケーションは、ギャラリースチルやキャッシュスチルの保存に使用されるため、常にシステムに接続されている必要があります。	Path: QQ/QqQQRRQRQ/QRQ/K
+[23:49 2025年10月31日] Text  現在値　　: '上のリストの最初のメディアストレージロケーションは、ギャラリースチルやキャッシュスチルの保存に使用されるため、常にシステムに接続されている必要があります。' 目標値: '上のリストの最初のメディアストレージロケーションは、ギャラリースチルやキャッシュスチルの保存に使用されるため、常にシステムに接続されている必要があります。' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQ/K (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ/2 (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: プロキシの生成場所	Path: QQ/QqQQRRQRQ/QRQ/K/
+[23:49 2025年10月31日] Text  現在値　　: 'プロキシの生成場所' 目標値: 'プロキシの生成場所' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQ/K/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRQ/D
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRQ/D (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRQ/QRQ/Dq
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRQ/Dq (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRQ/D/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRQ/D/ (既に目標状態)
+[23:49 2025年10月31日] セクション切り替え: デコードオプション -> QQ/QqQ87r
+[23:49 2025年10月31日] Check 変更適用　: QQ/QqQQRRQRQ/QQ2 1 -> 0
+[23:49 2025年10月31日] Check 変更結果　: 0 (目標: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QQQ/2 (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QQQ/Q2 (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QQQ/Q2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QQ2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QQ2r (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QQ2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: R3DにGPUを使用	Path: QQ/QqQQRRQRQ/QQK
+[23:49 2025年10月31日] Text  現在値　　: 'R3DにGPUを使用' 目標値: 'R3DにGPUを使用' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QQQ3 -> ディベイヤー
+[23:49 2025年10月31日] セクション切り替え: ビデオ＆オーディオ入出力 -> QQ/QqQ87s
+[23:49 2025年10月31日] Text  対象　　　: キャプチャーデバイス	Path: QQ/QqQQRRQRQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'キャプチャーデバイス' 目標値: 'キャプチャーデバイス' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQ3 -> なし
+[23:49 2025年10月31日] Text  対象　　　: モニターデバイス	Path: QQ/QqQQRRQRQ/QRQqK
+[23:49 2025年10月31日] Text  現在値　　: 'モニターデバイス' 目標値: 'モニターデバイス' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQqK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQq3 -> なし
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQr2 (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: 入出力エンジン	Path: QQ/QqQQRRQRqQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: '入出力エンジン' 目標値: '入出力エンジン' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QRQ3 -> システムオーディオ
+[23:49 2025年10月31日] Text  対象　　　: 再生処理バッファサイズ	Path: QQ/QqQQRRQRqQ/QRQqK
+[23:49 2025年10月31日] Text  現在値　　: '再生処理バッファサイズ' 目標値: '再生処理バッファサイズ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQqK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QRQq3 -> 自動
+[23:49 2025年10月31日] Text  対象　　　: レイテンシー	Path: QQ/QqQQRRQRqQ/QRQqKq
+[23:49 2025年10月31日] Text  現在値　　: 'レイテンシー' 目標値: 'レイテンシー' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQqKq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 10.0 ms	Path: QQ/QqQQRRQRqQ/QRQqK/
+[23:49 2025年10月31日] Text  現在値　　: '10.0 ms' 目標値: '10.0 ms' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQqK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: バッファサイズを記録	Path: QQ/QqQQRRQRqQ/QRQrK
+[23:49 2025年10月31日] Text  現在値　　: 'バッファサイズを記録' 目標値: 'バッファサイズを記録' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQrK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QRQr3 -> 5
+[23:49 2025年10月31日] Text  対象　　　: レイテンシー	Path: QQ/QqQQRRQRqQ/QRQrKq
+[23:49 2025年10月31日] Text  現在値　　: 'レイテンシー' 目標値: 'レイテンシー' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQrKq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 0.0 ms	Path: QQ/QqQQRRQRqQ/QRQrK/
+[23:49 2025年10月31日] Text  現在値　　: '0.0 ms' 目標値: '0.0 ms' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQrK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 入力デバイス	Path: QQ/QqQQRRQRqQ/QRQsK
+[23:49 2025年10月31日] Text  現在値　　: '入力デバイス' 目標値: '入力デバイス' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQsK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QRQs3 -> ヘッドセット (Yamaha TW-E7B)
+[23:49 2025年10月31日] Text  対象　　　: 出力デバイス	Path: QQ/QqQQRRQRqQ/QRQtK
+[23:49 2025年10月31日] Text  現在値　　: '出力デバイス' 目標値: '出力デバイス' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQtK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QRQt3 -> ヘッドホン (Yamaha TW-E7B)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ/2 (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: 外部モニターソース	Path: QQ/QqQQRRQRrQ/QQQQK
+[23:49 2025年10月31日] Text  現在値　　: '外部モニターソース' 目標値: '外部モニターソース' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QQQQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRrQ/QQQQ3 -> None
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQq2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQr2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQs2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQt2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQu2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQv2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQw2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQ/2 (既に目標状態: 0)
+[23:49 2025年10月31日] セクション切り替え: ビデオプラグイン -> QQ/QqQ87t
+[23:49 2025年10月31日] セクション切り替え: オーディオプラグイン -> QQ/QqQ87u
+[23:49 2025年10月31日] セクション切り替え: コントロールパネル -> QQ/QqQ87v
+[23:49 2025年10月31日] Text  対象　　　: グレーディングに使用するパネル	Path: QQ/QqQQRRQRQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'グレーディングに使用するパネル' 目標値: 'グレーディングに使用するパネル' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQ3 -> なし
+[23:49 2025年10月31日] Text  対象　　　: Fairlightのコンソールに選択	Path: QQ/QqQQRRQRqQ/QRK
+[23:49 2025年10月31日] Text  現在値　　: 'Fairlightのコンソールに選択' 目標値: 'Fairlightのコンソールに選択' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QR3 -> なし
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ2/ (既に目標状態: 0)
+[23:49 2025年10月31日] Text  対象　　　: ヘッドトラッカーのプロファイル	Path: QQ/QqQQRRQR/Q/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'ヘッドトラッカーのプロファイル' 目標値: 'ヘッドトラッカーのプロファイル' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQK (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQR/Q/QRQD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQR/Q/QRQD (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQR/Q/QRQDq
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQR/Q/QRQDq (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQR/Q/QRQD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQR/Q/QRQD/ (既に目標状態)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQQ2 (既に目標状態: 1)
+[23:49 2025年10月31日] セクション切り替え: 一般 -> QQ/QqQ87w
+[23:49 2025年10月31日] Text  対象　　　: 外部スクリプトに使用	Path: QQ/QqQQRRQRQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: '外部スクリプトに使用' 目標値: '外部スクリプトに使用' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQQ3 -> ローカル
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2r (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2s (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2t (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2u (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2v (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2w (既に目標状態: 0)
+[23:49 2025年10月31日] Spin  現在値　　: '500' 目標値: '500'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQRQ/QRQQrG (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: KB/s	Path: QQ/QqQQRRQRQ/QRQQrK
+[23:49 2025年10月31日] Text  現在値　　: 'KB/s' 目標値: 'KB/s' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQQrK (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQQr2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQQ/2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQQ/Q2 (既に目標状態: 0)
+[23:49 2025年10月31日] Edit  目標値　　: 	Path: QQ/QqQQRRQRQ/QRQQ/QQ4
+[23:49 2025年10月31日] Edit  現在値　　: '' 目標値: ''
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRQ/QRQQ/QQ4 (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2/ (既に目標状態: 1)
+[23:49 2025年10月31日] セクション切り替え: ユーザー -> QQ/Q2/
+[23:49 2025年10月31日] セクション切り替え: ユーザーインターフェース設定 -> QQ/QqQ87
+[23:49 2025年10月31日] Text  対象　　　: 言語	Path: QQ/QqQQRRQRQ/QRQK/
+[23:49 2025年10月31日] Text  現在値　　: '言語' 目標値: '言語' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK/ (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQ3/ -> 日本語
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2u (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2t (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2r (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2s (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2v (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: 0	Path: QQ/QqQQRRQRQ/QRQQQK
+[23:49 2025年10月31日] Text  現在値　　: '0' 目標値: '0' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQQQK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: フレーム	Path: QQ/QqQQRRQRQ/QRQQQK/
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム' 目標値: 'フレーム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQQQK/ (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2x (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2y (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2w (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2 (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: タイムラインの並べ替え	Path: QQ/QqQQRRQRQ/QRQKq
+[23:49 2025年10月31日] Text  現在値　　: 'タイムラインの並べ替え' 目標値: 'タイムラインの並べ替え' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQKq (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQ3 -> 最後に使用
+[23:49 2025年10月31日] Text  対象　　　: UI表示スケール	Path: QQ/QqQQRRQRQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'UI表示スケール' 目標値: 'UI表示スケール' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQ3q -> 自動
+[23:49 2025年10月31日] セクション切り替え: プロジェクトの保存＆ロード -> QQ/QqQ87q
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QR2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQ2q (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQ2 (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QRQ2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: バックアップ頻度	Path: QQ/QqQQRRQR/Q/QRQQKt
+[23:49 2025年10月31日] Text  現在値　　: 'バックアップ頻度' 目標値: 'バックアップ頻度' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQKt (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '10' 目標値: '10'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQQG/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 分ごと（最後の1時間）	Path: QQ/QqQQRRQR/Q/QRQQKr
+[23:49 2025年10月31日] Text  現在値　　: '分ごと（最後の1時間）' 目標値: '分ごと（最後の1時間）' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQKr (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 1時間ごとのバックアップ	Path: QQ/QqQQRRQR/Q/QRQQKq
+[23:49 2025年10月31日] Text  現在値　　: '1時間ごとのバックアップ' 目標値: '1時間ごとのバックアップ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQKq (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '2' 目標値: '2'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQQG (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 時間前まで保存	Path: QQ/QqQQRRQR/Q/QRQQKs
+[23:49 2025年10月31日] Text  現在値　　: '時間前まで保存' 目標値: '時間前まで保存' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQKs (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 1日ごとのバックアップ	Path: QQ/QqQQRRQR/Q/QRQQK
+[23:49 2025年10月31日] Text  現在値　　: '1日ごとのバックアップ' 目標値: '1日ごとのバックアップ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQK (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '2' 目標値: '2'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQQGq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 日前まで保存	Path: QQ/QqQQRRQR/Q/QRQQK/
+[23:49 2025年10月31日] Text  現在値　　: '日前まで保存' 目標値: '日前まで保存' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: バックアップの保存場所	Path: QQ/QqQQRRQR/Q/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'バックアップの保存場所' 目標値: 'バックアップの保存場所' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: C:\Users\ytaka\Videos\Resolve Project Backups	Path: QQ/QqQQRRQR/Q/QRQR4
+[23:49 2025年10月31日] Edit  現在値　　: 'C:\Users\ytaka\Videos\Resolve Project Backups' 目標値: 'C:\Users\ytaka\Videos\Resolve Project Backups'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQR/Q/QRQR4 (既に目標値)
+[23:49 2025年10月31日] セクション切り替え: キャッシュの管理 -> QQ/QqQ87r
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Spin  現在値　　: '30' 目標値: '30'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQRQ/QRQRG (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 日	Path: QQ/QqQQRRQRQ/QRQRK
+[23:49 2025年10月31日] Text  現在値　　: '日' 目標値: '日' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQRK (既に目標値)
+[23:49 2025年10月31日] セクション切り替え: 編集 -> QQ/QqQ87s
+[23:49 2025年10月31日] Text  対象　　　: 開始タイムコード	Path: QQ/QqQQRRQRQ/QRQK/
+[23:49 2025年10月31日] Text  現在値　　: '開始タイムコード' 目標値: '開始タイムコード' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK/ (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 01:00:00;00	Path: QQ/QqQQRRQRQ/QRQQq4
+[23:49 2025年10月31日] Edit  現在値　　: '01:00:00;00' 目標値: '01:00:00;00'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRQ/QRQQq4 (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: ビデオトラックの数	Path: QQ/QqQQRRQRQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'ビデオトラックの数' 目標値: 'ビデオトラックの数' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 1	Path: QQ/QqQQRRQRQ/QRQQ/K
+[23:49 2025年10月31日] Text  現在値　　: '1' 目標値: '1' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQQ/K (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: オーディオトラックの数	Path: QQ/QqQQRRQRQ/QRQKq
+[23:49 2025年10月31日] Text  現在値　　: 'オーディオトラックの数' 目標値: 'オーディオトラックの数' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQKq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 1	Path: QQ/QqQQRRQRQ/QRQQrK
+[23:49 2025年10月31日] Text  現在値　　: '1' 目標値: '1' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQQrK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: オーディオトラックの種類	Path: QQ/QqQQRRQRQ/QRQKr
+[23:49 2025年10月31日] Text  現在値　　: 'オーディオトラックの種類' 目標値: 'オーディオトラックの種類' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQKr (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQQ3 -> Stereo
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRR2 (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRR2q (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRR2r (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2y (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRR2s (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRR2t (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRR2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: 標準ジェネレーターの長さ	Path: QQ/QqQQRRQRrQ/QRRRuK
+[23:49 2025年10月31日] Text  現在値　　: '標準ジェネレーターの長さ' 目標値: '標準ジェネレーターの長さ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRuK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 5	Path: QQ/QqQQRRQRrQ/QRRRu4/
+[23:49 2025年10月31日] Edit  現在値　　: '5' 目標値: '5'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRu4/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRrQ/QRRRuD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRuD/ (既に目標状態)
+[23:49 2025年10月31日] Edit  目標値　　: 125	Path: QQ/QqQQRRQRrQ/QRRRu4
+[23:49 2025年10月31日] Edit  現在値　　: '125' 目標値: '125'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRu4 (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRrQ/QRRRuD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRuD (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: 標準トランジションの長さ	Path: QQ/QqQQRRQRrQ/QRRRtK
+[23:49 2025年10月31日] Text  現在値　　: '標準トランジションの長さ' 目標値: '標準トランジションの長さ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRtK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 1	Path: QQ/QqQQRRQRrQ/QRRRt4/
+[23:49 2025年10月31日] Edit  現在値　　: '1' 目標値: '1'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRt4/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRrQ/QRRRtD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRtD (既に目標状態)
+[23:49 2025年10月31日] Edit  目標値　　: 20	Path: QQ/QqQQRRQRrQ/QRRRt4
+[23:49 2025年10月31日] Edit  現在値　　: '20' 目標値: '20'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRt4 (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRrQ/QRRRtD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRtD/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: 標準スチルの長さ	Path: QQ/QqQQRRQRrQ/QRRRrK
+[23:49 2025年10月31日] Text  現在値　　: '標準スチルの長さ' 目標値: '標準スチルの長さ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRrK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 5	Path: QQ/QqQQRRQRrQ/QRRRr4/
+[23:49 2025年10月31日] Edit  現在値　　: '5' 目標値: '5'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRr4/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRrQ/QRRRrD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRrD/ (既に目標状態)
+[23:49 2025年10月31日] Edit  目標値　　: 125	Path: QQ/QqQQRRQRrQ/QRRRr4
+[23:49 2025年10月31日] Edit  現在値　　: '125' 目標値: '125'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRr4 (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRrQ/QRRRrD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRrD (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: プリロール時間	Path: QQ/QqQQRRQRrQ/QRRRsK
+[23:49 2025年10月31日] Text  現在値　　: 'プリロール時間' 目標値: 'プリロール時間' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRsK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 2	Path: QQ/QqQQRRQRrQ/QRRRs4/
+[23:49 2025年10月31日] Edit  現在値　　: '2' 目標値: '2'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRs4/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRrQ/QRRRsD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRsD (既に目標状態)
+[23:49 2025年10月31日] Edit  目標値　　: 20	Path: QQ/QqQQRRQRrQ/QRRRs4
+[23:49 2025年10月31日] Edit  現在値　　: '20' 目標値: '20'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRs4 (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRrQ/QRRRsD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRsD/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: ポストロール時間	Path: QQ/QqQQRRQRrQ/QRRRvK
+[23:49 2025年10月31日] Text  現在値　　: 'ポストロール時間' 目標値: 'ポストロール時間' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRvK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 2	Path: QQ/QqQQRRQRrQ/QRRRv4
+[23:49 2025年10月31日] Edit  現在値　　: '2' 目標値: '2'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRv4 (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRrQ/QRRRvD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRvD (既に目標状態)
+[23:49 2025年10月31日] Edit  目標値　　: 20	Path: QQ/QqQQRRQRrQ/QRRRv4/
+[23:49 2025年10月31日] Edit  現在値　　: '20' 目標値: '20'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRv4/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRrQ/QRRRvD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRvD/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: オーディオをサブフレーム単位でナッジ	Path: QQ/QqQQRRQRrQ/QRRRqK
+[23:49 2025年10月31日] Text  現在値　　: 'オーディオをサブフレーム単位でナッジ' 目標値: 'オーディオをサブフレーム単位でナッジ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRqK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 5	Path: QQ/QqQQRRQRrQ/QRRRq4
+[23:49 2025年10月31日] Edit  現在値　　: '5' 目標値: '5'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRq4 (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRrQ/QRRRqD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRqD (既に目標状態)
+[23:49 2025年10月31日] Edit  目標値　　: 10	Path: QQ/QqQQRRQRrQ/QRRRq4/
+[23:49 2025年10月31日] Edit  現在値　　: '10' 目標値: '10'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRq4/ (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRrQ/QRRRqD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRrQ/QRRRqD/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: ハンドルのデフォルト値	Path: QQ/QqQQRRQRrQ/QRRKq
+[23:49 2025年10月31日] Text  現在値　　: 'ハンドルのデフォルト値' 目標値: 'ハンドルのデフォルト値' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRKq (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 24	Path: QQ/QqQQRRQRrQ/QRRRw4
+[23:49 2025年10月31日] Edit  現在値　　: '24' 目標値: '24'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRw4 (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: フレーム	Path: QQ/QqQQRRQRrQ/QRRRwK
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム' 目標値: 'フレーム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRwK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: ファストナッジのデフォルト値	Path: QQ/QqQQRRQRrQ/QRRK
+[23:49 2025年10月31日] Text  現在値　　: 'ファストナッジのデフォルト値' 目標値: 'ファストナッジのデフォルト値' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 5	Path: QQ/QqQQRRQRrQ/QRRR4
+[23:49 2025年10月31日] Edit  現在値　　: '5' 目標値: '5'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRR4 (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: フレーム	Path: QQ/QqQQRRQRrQ/QRRRK
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム' 目標値: 'フレーム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 再生ヘッドの影の長さ（前）	Path: QQ/QqQQRRQRrQ/QRRKr
+[23:49 2025年10月31日] Text  現在値　　: '再生ヘッドの影の長さ（前）' 目標値: '再生ヘッドの影の長さ（前）' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRKr (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 5	Path: QQ/QqQQRRQRrQ/QRRR/4
+[23:49 2025年10月31日] Edit  現在値　　: '5' 目標値: '5'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRR/4 (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: フレーム	Path: QQ/QqQQRRQRrQ/QRRR/K
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム' 目標値: 'フレーム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRR/K (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 再生ヘッドの影の長さ（後）	Path: QQ/QqQQRRQRrQ/QRRK/
+[23:49 2025年10月31日] Text  現在値　　: '再生ヘッドの影の長さ（後）' 目標値: '再生ヘッドの影の長さ（後）' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRK/ (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 5	Path: QQ/QqQQRRQRrQ/QRRRx4
+[23:49 2025年10月31日] Edit  現在値　　: '5' 目標値: '5'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRrQ/QRRRx4 (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: フレーム	Path: QQ/QqQQRRQRrQ/QRRRxK
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム' 目標値: 'フレーム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRrQ/QRRRxK (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2z (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2qr (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2/ (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2v (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2w (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2x (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2r (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2s (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2t (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRrQ/QRR2u (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRsQ/QR2 (既に目標状態: 0)
+[23:49 2025年10月31日] Text  対象　　　: フェードイン	Path: QQ/QqQQRRQR/Q/QRQQK
+[23:49 2025年10月31日] Text  現在値　　: 'フェードイン' 目標値: 'フェードイン' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQR/Q/QRQQ3 -> 
+[23:49 2025年10月31日] Text  対象　　　: フェードアウト	Path: QQ/QqQQRRQR/Q/QRQQqK
+[23:49 2025年10月31日] Text  現在値　　: 'フェードアウト' 目標値: 'フェードアウト' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQqK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQR/Q/QRQQq3 -> 
+[23:49 2025年10月31日] Text  対象　　　: クロスフェード	Path: QQ/QqQQRRQR/Q/QRQQ/K
+[23:49 2025年10月31日] Text  現在値　　: 'クロスフェード' 目標値: 'クロスフェード' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQ/K (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQR/Q/QRQQ/Q3 -> 
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQR/Q/QRQQ/Q3/ -> 
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQR/Q/QRQ/D
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQR/Q/QRQ/D (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQR/Q/QRQ/Dq
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQR/Q/QRQ/Dq (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQR/Q/QRQ/D/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQR/Q/QRQ/D/ (既に目標状態)
+[23:49 2025年10月31日] セクション切り替え: カラー -> QQ/QqQ87t
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2r (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2t (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2s (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2x (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2/ (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2u (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2w (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRRQQ2v (既に目標状態: 0)
+[23:49 2025年10月31日] Text  対象　　　: ツール背景のヒストグラム	Path: QQ/QqQQRRQRQ/QRRQQK
+[23:49 2025年10月31日] Text  現在値　　: 'ツール背景のヒストグラム' 目標値: 'ツール背景のヒストグラム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRQQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRRQQQ3 -> 入力
+[23:49 2025年10月31日] Text  対象　　　: クリップのキューポイント	Path: QQ/QqQQRRQRQ/QRRQK
+[23:49 2025年10月31日] Text  現在値　　: 'クリップのキューポイント' 目標値: 'クリップのキューポイント' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRQK (既に目標値)
+[23:49 2025年10月31日] Edit  目標値　　: 0	Path: QQ/QqQQRRQRQ/QRRQR4
+[23:49 2025年10月31日] Edit  現在値　　: '0' 目標値: '0'
+[23:49 2025年10月31日] Edit  変更不要　: QQ/QqQQRRQRQ/QRRQR4 (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: フレーム目に設定（カラーページ）	Path: QQ/QqQQRRQRQ/QRRQRK
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム目に設定（カラーページ）' 目標値: 'フレーム目に設定（カラーページ）' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRQRK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 分割スクリーンの「隣のクリップ」の数	Path: QQ/QqQQRRQRQ/QRRQK/
+[23:49 2025年10月31日] Text  現在値　　: '分割スクリーンの「隣のクリップ」の数' 目標値: '分割スクリーンの「隣のクリップ」の数' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRQK/ (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRRQQq3 -> 3
+[23:49 2025年10月31日] Text  対象　　　: クリップの切り替え時	Path: QQ/QqQQRRQRQ/QRRQQrK
+[23:49 2025年10月31日] Text  現在値　　: 'クリップの切り替え時' 目標値: 'クリップの切り替え時' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRQQrK (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRQ/QRRQQrDr
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRQQrDr (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRRQQrDq
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRQQrDq (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRRQQrD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRQQrD (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRRQQrD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRQQrD/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: カラーピッカー	Path: QQ/QqQQRRQRQ/QRRQQ/K
+[23:49 2025年10月31日] Text  現在値　　: 'カラーピッカー' 目標値: 'カラーピッカー' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRQQ/K (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRQ/QRRQQ/D
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRQQ/D (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRRQQ/D/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRQQ/D/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: ターゲットクリップの設定	Path: QQ/QqQQRRQRqQ/QRRK
+[23:49 2025年10月31日] Text  現在値　　: 'ターゲットクリップの設定' 目標値: 'ターゲットクリップの設定' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRRK (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRqQ/QRRD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRqQ/QRRD (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRqQ/QRRDq
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRqQ/QRRDq (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRqQ/QRRDr
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRqQ/QRRDr (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRqQ/QRRD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRqQ/QRRD/ (既に目標状態)
+[23:49 2025年10月31日] Text  対象　　　: ラボ向け濃度	Path: QQ/QqQQRRQR/Q/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'ラボ向け濃度' 目標値: 'ラボ向け濃度' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQK (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '25.00' 目標値: '25.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQG (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 赤	Path: QQ/QqQQRRQR/Q/QRQKq
+[23:49 2025年10月31日] Text  現在値　　: '赤' 目標値: '赤' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQKq (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '25.00' 目標値: '25.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQGq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 緑	Path: QQ/QqQQRRQR/Q/QRQKr
+[23:49 2025年10月31日] Text  現在値　　: '緑' 目標値: '緑' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQKr (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '25.00' 目標値: '25.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQG/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 青	Path: QQ/QqQQRRQR/Q/QRQK/
+[23:49 2025年10月31日] Text  現在値　　: '青' 目標値: '青' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 増加濃度	Path: QQ/QqQQRRQR/Q/QRQqKr
+[23:49 2025年10月31日] Text  現在値　　: '増加濃度' 目標値: '増加濃度' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQqKr (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '1.00' 目標値: '1.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQqGq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 赤	Path: QQ/QqQQRRQR/Q/QRQqKq
+[23:49 2025年10月31日] Text  現在値　　: '赤' 目標値: '赤' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQqKq (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '1.00' 目標値: '1.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQqG (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 緑	Path: QQ/QqQQRRQR/Q/QRQqK
+[23:49 2025年10月31日] Text  現在値　　: '緑' 目標値: '緑' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQqK (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '1.00' 目標値: '1.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQqG/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 青	Path: QQ/QqQQRRQR/Q/QRQqK/
+[23:49 2025年10月31日] Text  現在値　　: '青' 目標値: '青' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQqK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: ステップサイズ	Path: QQ/QqQQRRQR/Q/QRQ/Kq
+[23:49 2025年10月31日] Text  現在値　　: 'ステップサイズ' 目標値: 'ステップサイズ' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQ/Kq (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '1.00' 目標値: '1.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQ/G (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 赤	Path: QQ/QqQQRRQR/Q/QRQ/K
+[23:49 2025年10月31日] Text  現在値　　: '赤' 目標値: '赤' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQ/K (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '1.00' 目標値: '1.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQ/Gq (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 緑	Path: QQ/QqQQRRQR/Q/QRQ/Kr
+[23:49 2025年10月31日] Text  現在値　　: '緑' 目標値: '緑' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQ/Kr (既に目標値)
+[23:49 2025年10月31日] Spin  現在値　　: '1.00' 目標値: '1.00'
+[23:49 2025年10月31日] Spin  変更不要　: QQ/QqQQRRQR/Q/QRQ/G/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 青	Path: QQ/QqQQRRQR/Q/QRQ/K/
+[23:49 2025年10月31日] Text  現在値　　: '青' 目標値: '青' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQ/K/ (既に目標値)
+[23:49 2025年10月31日] セクション切り替え: Fairlight -> QQ/QqQ87u
+[23:49 2025年10月31日] Text  対象　　　: ビデオモニターのオフセット	Path: QQ/QqQQRRQRQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'ビデオモニターのオフセット' 目標値: 'ビデオモニターのオフセット' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRQ/QRQ3 -> 0
+[23:49 2025年10月31日] Text  対象　　　: フレーム	Path: QQ/QqQQRRQRQ/QRQK/
+[23:49 2025年10月31日] Text  現在値　　: 'フレーム' 目標値: 'フレーム' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRQK/ (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QRQQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Text  対象　　　: ループジョグ位置	Path: QQ/QqQQRRQRqQ/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'ループジョグ位置' 目標値: 'ループジョグ位置' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQK (既に目標値)
+[23:49 2025年10月31日] Combo 変更不要　: QQ/QqQQRRQRqQ/QRQ3 -> Centered
+[23:49 2025年10月31日] Text  対象　　　: ループジョグ範囲	Path: QQ/QqQQRRQRqQ/QRQK/
+[23:49 2025年10月31日] Text  現在値　　: 'ループジョグ範囲' 目標値: 'ループジョグ範囲' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQK/ (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 500	Path: QQ/QqQQRRQRqQ/QRQQQK
+[23:49 2025年10月31日] Text  現在値　　: '500' 目標値: '500' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQQQK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: ミリ秒	Path: QQ/QqQQRRQRqQ/QRQQK
+[23:49 2025年10月31日] Text  現在値　　: 'ミリ秒' 目標値: 'ミリ秒' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRqQ/QRQQK (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ2 (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRqQ/QRQ2/ (既に目標状態: 1)
+[23:49 2025年10月31日] Text  対象　　　: グライド時間	Path: QQ/QqQQRRQR/Q/QRK
+[23:49 2025年10月31日] Text  現在値　　: 'グライド時間' 目標値: 'グライド時間' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: 250	Path: QQ/QqQQRRQR/Q/QRQQK
+[23:49 2025年10月31日] Text  現在値　　: '250' 目標値: '250' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQQK (既に目標値)
+[23:49 2025年10月31日] Text  対象　　　: ミリ秒	Path: QQ/QqQQRRQR/Q/QRQK
+[23:49 2025年10月31日] Text  現在値　　: 'ミリ秒' 目標値: 'ミリ秒' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQR/Q/QRQK (既に目標値)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQR/Q/QR2 (既に目標状態: 0)
+[23:49 2025年10月31日] セクション切り替え: 再生設定 -> QQ/QqQ87v
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QR2q (既に目標状態: 0)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QR2/ (既に目標状態: 0)
+[23:49 2025年10月31日] Text  対象　　　: パフォーマンスモード	Path: QQ/QqQQRRQRQ/QRRK
+[23:49 2025年10月31日] Text  現在値　　: 'パフォーマンスモード' 目標値: 'パフォーマンスモード' 方法2(Name)
+[23:49 2025年10月31日] Text  変更不要　: QQ/QqQQRRQRQ/QRRK (既に目標値)
+[23:49 2025年10月31日] Radio 現在値　　: 1 目標: 1 パス: QQ/QqQQRRQRQ/QRRDq
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRDq (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRRD
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRD (既に目標状態)
+[23:49 2025年10月31日] Radio 現在値　　: 0 目標: 0 パス: QQ/QqQQRRQRQ/QRRD/
+[23:49 2025年10月31日] Radio 変更不要　: QQ/QqQQRRQRQ/QRRD/ (既に目標状態)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QR2 (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QR2r (既に目標状態: 1)
+[23:49 2025年10月31日] Check 変更不要　: QQ/QqQQRRQRQ/QR2s (既に目標状態: 1)
+[23:49 2025年10月31日] 設定適用処理が完了しました
+[23:49 2025年10月31日] セクション切り替え: 17 件
+[23:49 2025年10月31日] Check 変更: 1 件
+[23:49 2025年10月31日] Combo 変更: 0 件
+[23:49 2025年10月31日] Edit  変更: 0 件
+[23:49 2025年10月31日] Spin  変更: 0 件
+[23:49 2025年10月31日] Text  変更: 0 件
+[23:49 2025年10月31日] Radio 変更: 0 件
+[23:49 2025年10月31日] エラー件数: 0 件
+[23:49 2025年10月31日] 終了フラグファイルを生成しました: G:\マイドライブ\DaVinci\Autohotkey\Prefer\write_end.txt

@@ -1,0 +1,389 @@
+[DavinciResolve環境設定 取得結果]
+	PC名: LAPTOP-IRPI618B
+	実行時刻: 23:34 2025年10月14日
+[システム]	QQ/Q2
+[メモリー＆GPU]	QQ/QqQ87
+    [メモリーコンフィギュレーション]
+	Text  : システムメモリー	Path: QQ/QqQQRRQRQ/QQK
+	Text  : 31.4 GB	Path: QQ/QqQQRRQRQ/QQKq
+	Text  : Resolveのメモリー使用を制限	Path: QQ/QqQQRRQRQ/QQKr
+	Text  : 23.5 GB	Path: QQ/QqQQRRQRQ/QQQK
+	Text  : Fusionのメモリーキャッシュを制限	Path: QQ/QqQQRRQRQ/QQK/
+	Text  : 17.7 GB	Path: QQ/QqQQRRQRQ/QQQ/K
+    [GPUコンフィギュレーション]
+	Text  : GPU処理モード	Path: QQ/QqQQRRQR/Q/QQK/
+	Combo : CUDA	Path: QQ/QqQQRRQR/Q/QQQ/3
+	Check : 1,自動	Path: QQ/QqQQRRQR/Q/QQQ/2
+	Check : 1,NVIDIAでNeural Engine最適化を使用	Path: QQ/QqQQRRQR/Q/QQ2/
+	Text  : GPU選択	Path: QQ/QqQQRRQR/Q/QQK
+	Check : 1,自動	Path: QQ/QqQQRRQR/Q/QQ2
+	Head  : 2	Path: QQ/QqQQRRQR/Q/QQQNZ
+	Head  : 名前	Path: QQ/QqQQRRQR/Q/QQQNZq
+	Head  : メモリー	Path: QQ/QqQQRRQR/Q/QQQNZr
+	Head  : 種類	Path: QQ/QqQQRRQR/Q/QQQNZs
+	Head  : ディテール	Path: QQ/QqQQRRQR/Q/QQQNZ/
+	item  : 	Path: QQ/QqQQRRQR/Q/QQQNO
+	item  : Intel Arc Graphics	Path: QQ/QqQQRRQR/Q/QQQNOq
+	item  : 16.4 GB   	Path: QQ/QqQQRRQR/Q/QQQNOr
+	item  : 統合	Path: QQ/QqQQRRQR/Q/QQQNOs
+	item  : 使用中のディスクリートGPU	Path: QQ/QqQQRRQR/Q/QQQNOt
+	item  : 	Path: QQ/QqQQRRQR/Q/QQQNOu
+	item  : NVIDIA GeForce RTX 4070 Laptop GPU	Path: QQ/QqQQRRQR/Q/QQQNOv
+	item  : 8.0 GB   	Path: QQ/QqQQRRQR/Q/QQQNOw
+	item  : 個別	Path: QQ/QqQQRRQR/Q/QQQNOx
+	item  : メインディスプレイGPU	Path: QQ/QqQQRRQR/Q/QQQNO/
+[メディアストレージ]	QQ/QqQ87q
+    [メディアストレージロケーション]
+	Head  : マウント	Path: QQ/QqQQRRQRQ/QRQQqNZ
+	Head  : マッピングマウント	Path: QQ/QqQQRRQRQ/QRQQqNZq
+	Head  : ダイレクト入出力	Path: QQ/QqQQRRQRQ/QRQQqNZ/
+	item  : C:\Users\ytaka\Videos	Path: QQ/QqQQRRQRQ/QRQQqNO
+	item  : 	Path: QQ/QqQQRRQRQ/QRQQqNOq
+	item  : 	Path: QQ/QqQQRRQRQ/QRQQqNO/
+	Text  : 1メディアストレージロケーション	Path: QQ/QqQQRRQRQ/QRQQ/K
+	Text  : 上のリストの最初のメディアストレージロケーションは、ギャラリースチルやキャッシュスチルの保存に使用されるため、常にシステムに接続されている必要があります。	Path: QQ/QqQQRRQRQ/QRQ/K
+	Check : 1,接続されているストレージロケーションを自動的に表示	Path: QQ/QqQQRRQRQ/QRQ/2
+	Text  : プロキシの生成場所	Path: QQ/QqQQRRQRQ/QRQ/K/
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRQ/D
+	Radio : 1	Path: QQ/QqQQRRQRQ/QRQ/Dq
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRQ/D/
+[デコードオプション]	QQ/QqQ87r
+    [デコードオプション]
+	Check : 0,Blackmagic RAWのデコードにGPUを使用	Path: QQ/QqQQRRQRQ/QQ2
+	Check : 1,H.264/H.265のデコードにハードウェアアクセラレートを使用	Path: QQ/QqQQRRQRQ/QQQ/2
+	Check : 1,NVIDIA	Path: QQ/QqQQRRQRQ/QQQ/Q2
+	Check : 1,Intel Quick Sync	Path: QQ/QqQQRRQRQ/QQQ/Q2/
+	Check : 0,easyDCPデコーダーを使用	Path: QQ/QqQQRRQRQ/QQ2q
+	Check : 0,メディアプールに書き込み中のファイルを自動的に更新	Path: QQ/QqQQRRQRQ/QQ2r
+	Check : 1,Blackmagic Cloudからのダウンロード中にファイルを配信	Path: QQ/QqQQRRQRQ/QQ2/
+	Text  : R3DにGPUを使用	Path: QQ/QqQQRRQRQ/QQK
+	Combo : ディベイヤー	Path: QQ/QqQQRRQRQ/QQQ3
+[ビデオ＆オーディオ入出力]	QQ/QqQ87s
+    [ビデオ入出力]
+	Text  : キャプチャーデバイス	Path: QQ/QqQQRRQRQ/QRQK
+	Combo : なし	Path: QQ/QqQQRRQRQ/QRQ3
+	Text  : モニターデバイス	Path: QQ/QqQQRRQRQ/QRQqK
+	Combo : なし	Path: QQ/QqQQRRQRQ/QRQq3
+	Check : 1,アプリケーション使用時以外はビデオデバイスの認識を外す	Path: QQ/QqQQRRQRQ/QRQr2
+    [オーディオ入出力]
+	Text  : 入出力エンジン	Path: QQ/QqQQRRQRqQ/QRQK
+	Combo : システムオーディオ	Path: QQ/QqQQRRQRqQ/QRQ3
+	Text  : 再生処理バッファサイズ	Path: QQ/QqQQRRQRqQ/QRQqK
+	Combo : 自動	Path: QQ/QqQQRRQRqQ/QRQq3
+	Text  : レイテンシー	Path: QQ/QqQQRRQRqQ/QRQqKq
+	Text  : 10.0 ms	Path: QQ/QqQQRRQRqQ/QRQqK/
+	Text  : バッファサイズを記録	Path: QQ/QqQQRRQRqQ/QRQrK
+	Combo : 5	Path: QQ/QqQQRRQRqQ/QRQr3
+	Text  : レイテンシー	Path: QQ/QqQQRRQRqQ/QRQrKq
+	Text  : 0.0 ms	Path: QQ/QqQQRRQRqQ/QRQrK/
+	Text  : 入力デバイス	Path: QQ/QqQQRRQRqQ/QRQsK
+	Combo : ヘッドセット (Yamaha TW-E7B)	Path: QQ/QqQQRRQRqQ/QRQs3
+	Text  : 出力デバイス	Path: QQ/QqQQRRQRqQ/QRQtK
+	Combo : ヘッドホン (Yamaha TW-E7B)	Path: QQ/QqQQRRQRqQ/QRQt3
+	Text  : 	Path: QQ/QqQQRRQRqQ/QRQ/K
+	Check : 1,自動スピーカーコンフィギュレーション	Path: QQ/QqQQRRQRqQ/QRQ/2
+    [モニターシステム外部入力]
+	Text  : 外部モニターソース	Path: QQ/QqQQRRQRrQ/QQQQK
+	Combo : None	Path: QQ/QqQQRRQRrQ/QQQQ3
+    [イマーシブオーディオ]
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQK
+	Check : 0,Ambisonicsを有効化	Path: QQ/QqQQRRQR/Q/QRQ2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQqK
+	Check : 0,Audio Vividを有効化	Path: QQ/QqQQRRQR/Q/QRQq2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQrK
+	Check : 0,Auro-3Dを有効化	Path: QQ/QqQQRRQR/Q/QRQr2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQsK
+	Check : 0,BS.2051を有効化	Path: QQ/QqQQRRQR/Q/QRQs2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQtK
+	Check : 0,Dolby Atmosを有効化	Path: QQ/QqQQRRQR/Q/QRQt2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQuK
+	Check : 0,MPEG-H Audioを有効化	Path: QQ/QqQQRRQR/Q/QRQu2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQvK
+	Check : 0,22.2サラウンドを有効化	Path: QQ/QqQQRRQR/Q/QRQv2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQwK
+	Check : 0,SMPTE ST 2098を有効化	Path: QQ/QqQQRRQR/Q/QRQw2
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQ/K
+	Check : 0,360 Reality Audioを有効化	Path: QQ/QqQQRRQR/Q/QRQ/2
+[ビデオプラグイン]	QQ/QqQ87t
+	Head  : パス	Path: QQ/QqQQRRQRQ/QRQQNZ/
+    [OpenFXプラグイン]
+	Head  : 	Path: QQ/QqQQRRQRQ/QRQQNZ
+	Head  : 名前	Path: QQ/QqQQRRQRQ/QRQQNZq
+	Head  : 状況	Path: QQ/QqQQRRQRQ/QRQQNZr
+[オーディオプラグイン]	QQ/QqQ87u
+	Head  : ID	Path: QQ/QqQQRRQRqQ/QRQQNZ/
+    [VSTエフェクト]
+	Head  : フォルダー	Path: QQ/QqQQRRQRQ/QRQQNZ
+	item  : C:\Program Files\Steinberg\VstPlugins	Path: QQ/QqQQRRQRQ/QRQQNO
+	item  : C:\Program Files\VstPlugins	Path: QQ/QqQQRRQRQ/QRQQNOq
+	item  : C:\Program Files\Common Files\VST3	Path: QQ/QqQQRRQRQ/QRQQNO/
+    [使用可能なプラグイン]
+	Head  : 	Path: QQ/QqQQRRQRqQ/QRQQNZ
+	Head  : 名前	Path: QQ/QqQQRRQRqQ/QRQQNZq
+	Head  : 種類	Path: QQ/QqQQRRQRqQ/QRQQNZr
+	Head  : 状況	Path: QQ/QqQQRRQRqQ/QRQQNZs
+	Head  : カテゴリー	Path: QQ/QqQQRRQRqQ/QRQQNZt
+    [外部オーディオ処理の設定]
+	Head  : 名前	Path: QQ/QqQQRRQR/Q/QRQQNZ
+	Head  : パス	Path: QQ/QqQQRRQR/Q/QRQQNZq
+	Head  : 種類	Path: QQ/QqQQRRQR/Q/QRQQNZ/
+[コントロールパネル]	QQ/QqQ87v
+    [カラーグレーディングパネル]
+	Text  : グレーディングに使用するパネル	Path: QQ/QqQQRRQRQ/QRQK
+	Combo : なし	Path: QQ/QqQQRRQRQ/QRQ3
+    [オーディオコンソール]
+	Text  : Fairlightのコンソールに選択	Path: QQ/QqQQRRQRqQ/QRK
+	Combo : なし	Path: QQ/QqQQRRQRqQ/QR3
+	Check : 0,MIDIオーディオコンソールを使用	Path: QQ/QqQQRRQRqQ/QRQ2
+	Check : 0,早送り＆巻き戻しをジャンプとして使用	Path: QQ/QqQQRRQRqQ/QRQ2q
+	Check : 0,常にジョグ	Path: QQ/QqQQRRQRqQ/QRQ2/
+    [ヘッドトラッカー]
+	Text  : ヘッドトラッカーのプロファイル	Path: QQ/QqQQRRQR/Q/QRQK
+	Radio : 1	Path: QQ/QqQQRRQR/Q/QRQD
+	Radio : 0	Path: QQ/QqQQRRQR/Q/QRQDq
+	Radio : 0	Path: QQ/QqQQRRQR/Q/QRQD/
+	Check : 1,コントロールパネルの状況をメインフッターに表示	Path: QQ/QqQQRRQQ2
+[一般]	QQ/QqQ87w
+    [一般環境設定]
+	Text  : 外部スクリプトに使用	Path: QQ/QqQQRRQRQ/QRQK
+	Combo : ローカル	Path: QQ/QqQQRRQRQ/QRQQ3
+	Check : 0,可能な場合はビューアに10-bitイメージを表示	Path: QQ/QqQQRRQRQ/QRQ2
+	Check : 0,WindowsのディスプレイカラーマネージメントとHDRをビューアに使用	Path: QQ/QqQQRRQRQ/QRQ2q
+	Check : 0,プロジェクトライブラリにアクセスする際のクラウドデータ通信を最適化	Path: QQ/QqQQRRQRQ/QRQ2r
+	Check : 0,Rec.709 SceneクリップをRec.709-Aとして自動的にタグ付け	Path: QQ/QqQQRRQRQ/QRQ2s
+	Check : 0,リモートレンダリングジョブ用に他のプロジェクトライブラリを自動的にスキャン	Path: QQ/QqQQRRQRQ/QRQ2t
+	Check : 1,アップデートを自動的にチェック	Path: QQ/QqQQRRQRQ/QRQ2u
+	Check : 0,新しいベータプログラムの通知を自動的に許可	Path: QQ/QqQQRRQRQ/QRQ2v
+	Check : 0,アプリケーションが予期せず終了した際にレポートを送信	Path: QQ/QqQQRRQRQ/QRQ2w
+	Spin  : 500	Path: QQ/QqQQRRQRQ/QRQQrG
+	Text  : KB/s	Path: QQ/QqQQRRQRQ/QRQQrK
+	Check : 0,Presentationsのアップロード速度を制限：	Path: QQ/QqQQRRQRQ/QRQQr2
+	Check : 0,Blackmagic Cloudなしでリモートモニタリングを使用	Path: QQ/QqQQRRQRQ/QRQQ/2
+	Check : 0,リモートモニタリングにTURNサーバーを使用	Path: QQ/QqQQRRQRQ/QRQQ/Q2
+	Edit  : 	Path: QQ/QqQQRRQRQ/QRQQ/QQ4
+	Check : 1,Blackmagic Cloud同期が有効なプロジェクトが開いている際にスリープを回避	Path: QQ/QqQQRRQRQ/QRQ2/
+    [LUTの保存先]
+	Head  : 保存先	Path: QQ/QqQQRRQR/Q/QRQNZ
+[ユーザー]	QQ/Q2/
+[ユーザーインターフェース設定]	QQ/QqQ87
+    [ワークスペースオプション]
+	Text  : 言語	Path: QQ/QqQQRRQRQ/QRQK/
+	Combo : 日本語	Path: QQ/QqQQRRQRQ/QRQ3/
+	Check : 0,起動時に最後に作業したプロジェクトをロード	Path: QQ/QqQQRRQRQ/QRQ2u
+	Check : 1,縦方向ビデオに最適化されたUIレイアウトを使用	Path: QQ/QqQQRRQRQ/QRQ2/
+	Check : 0,ユーザーインターフェースにフォーカスインジケーターを表示	Path: QQ/QqQQRRQRQ/QRQ2t
+	Check : 0,インターフェースにグレー背景を使用	Path: QQ/QqQQRRQRQ/QRQ2r
+	Check : 1,ビューアにグレー背景を使用	Path: QQ/QqQQRRQRQ/QRQ2s
+	Check : 1,ビューアのイメージを正方形ピクセルにリサイズ	Path: QQ/QqQQRRQRQ/QRQ2v
+	Text  : 0	Path: QQ/QqQQRRQRQ/QRQQQK
+	Text  : 	Path: QQ/QqQQRRQRQ/QRQQQKq
+	Text  : フレーム	Path: QQ/QqQQRRQRQ/QRQQQK/
+	Check : 0,ビューアのフレームを遅らせる	Path: QQ/QqQQRRQRQ/QRQQ2
+	Check : 0,一時停止時に1フィールドのみ出力	Path: QQ/QqQQRRQRQ/QRQ2x
+	Check : 0,コマ落ち検出時に再生を停止	Path: QQ/QqQQRRQRQ/QRQ2q
+	Check : 1,処理できないフレーム/クリップがある場合にレンダリングを停止	Path: QQ/QqQQRRQRQ/QRQ2y
+	Check : 0,再生ヘッドの影を表示	Path: QQ/QqQQRRQRQ/QRQ2w
+	Check : 1,2Dタイムラインスクロール	Path: QQ/QqQQRRQRQ/QRQ2
+	Text  : タイムラインの並べ替え	Path: QQ/QqQQRRQRQ/QRQKq
+	Combo : 最後に使用	Path: QQ/QqQQRRQRQ/QRQ3
+	Text  : UI表示スケール	Path: QQ/QqQQRRQRQ/QRQK
+	Combo : 自動	Path: QQ/QqQQRRQRQ/QRQ3q
+[プロジェクトの保存＆ロード]	QQ/QqQ87q
+    [設定のロード]
+	Check : 0,プロジェクトを開く際にすべてのタイムラインをロード	Path: QQ/QqQQRRQRQ/QR2
+    [設定の保存]
+	Check : 1,ライブ保存	Path: QQ/QqQQRRQR/Q/QRQ2q
+	Check : 1,プロジェクトバックアップ	Path: QQ/QqQQRRQR/Q/QRQ2
+	Check : 1,タイムラインバックアップ	Path: QQ/QqQQRRQR/Q/QRQ2/
+	Text  : バックアップ頻度	Path: QQ/QqQQRRQR/Q/QRQQKt
+	Spin  : 10	Path: QQ/QqQQRRQR/Q/QRQQG/
+	Text  : 分ごと（最後の1時間）	Path: QQ/QqQQRRQR/Q/QRQQKr
+	Text  : 1時間ごとのバックアップ	Path: QQ/QqQQRRQR/Q/QRQQKq
+	Spin  : 2	Path: QQ/QqQQRRQR/Q/QRQQG
+	Text  : 時間前まで保存	Path: QQ/QqQQRRQR/Q/QRQQKs
+	Text  : 1日ごとのバックアップ	Path: QQ/QqQQRRQR/Q/QRQQK
+	Spin  : 2	Path: QQ/QqQQRRQR/Q/QRQQGq
+	Text  : 日前まで保存	Path: QQ/QqQQRRQR/Q/QRQQK/
+	Text  : バックアップの保存場所	Path: QQ/QqQQRRQR/Q/QRQK
+	Edit  : C:\Users\ytaka\Videos\Resolve Project Backups	Path: QQ/QqQQRRQR/Q/QRQR4
+[キャッシュの管理]	QQ/QqQ87r
+    [メディアキャッシュ設定]
+	Check : 0,次の期間より古いキャッシュファイルを削除：	Path: QQ/QqQQRRQRQ/QRQ2
+	Spin  : 30	Path: QQ/QqQQRRQRQ/QRQRG
+	Text  : 日	Path: QQ/QqQQRRQRQ/QRQRK
+[編集]	QQ/QqQ87s
+    [新規タイムライン設定]
+	Text  : 開始タイムコード	Path: QQ/QqQQRRQRQ/QRQK/
+	Edit  : 01:00:00;00	Path: QQ/QqQQRRQRQ/QRQQq4
+	Text  : ビデオトラックの数	Path: QQ/QqQQRRQRQ/QRQK
+	Text  : 1	Path: QQ/QqQQRRQRQ/QRQQ/K
+	Text  : 	Path: QQ/QqQQRRQRQ/QRQQ/K/
+	Text  : オーディオトラックの数	Path: QQ/QqQQRRQRQ/QRQKq
+	Text  : 1	Path: QQ/QqQQRRQRQ/QRQQrK
+	Text  : 	Path: QQ/QqQQRRQRQ/QRQQrK/
+	Text  : オーディオトラックの種類	Path: QQ/QqQQRRQRQ/QRQKr
+	Combo : Stereo	Path: QQ/QqQQRRQRQ/QRQQ3
+    [自動スマートビン]
+	Check : 1,スマートビン - タイムライン	Path: QQ/QqQQRRQRqQ/QRR2
+	Check : 1,自動スマートビン - キーワード	Path: QQ/QqQQRRQRqQ/QRR2q
+	Check : 1,自動スマートビン収集	Path: QQ/QqQQRRQRqQ/QRR2r
+	Check : 0,メディアプールで現在のクリップを常にハイライト	Path: QQ/QqQQRRQRrQ/QRR2y
+	Check : 1,自動スマートビン - 人物メタデータ	Path: QQ/QqQQRRQRqQ/QRR2s
+	Check : 1,自動スマートビン - ショットメタデータ	Path: QQ/QqQQRRQRqQ/QRR2t
+	Check : 1,自動スマートビン - シーンメタデータ	Path: QQ/QqQQRRQRqQ/QRR2/
+    [一般設定]
+	Text  : 標準ジェネレーターの長さ	Path: QQ/QqQQRRQRrQ/QRRRuK
+	Edit  : 5	Path: QQ/QqQQRRQRrQ/QRRRu4/
+	Radio : 1	Path: QQ/QqQQRRQRrQ/QRRRuD/
+	Edit  : 125	Path: QQ/QqQQRRQRrQ/QRRRu4
+	Radio : 0	Path: QQ/QqQQRRQRrQ/QRRRuD
+	Text  : 標準トランジションの長さ	Path: QQ/QqQQRRQRrQ/QRRRtK
+	Edit  : 1	Path: QQ/QqQQRRQRrQ/QRRRt4/
+	Radio : 1	Path: QQ/QqQQRRQRrQ/QRRRtD
+	Edit  : 20	Path: QQ/QqQQRRQRrQ/QRRRt4
+	Radio : 0	Path: QQ/QqQQRRQRrQ/QRRRtD/
+	Text  : 標準スチルの長さ	Path: QQ/QqQQRRQRrQ/QRRRrK
+	Edit  : 5	Path: QQ/QqQQRRQRrQ/QRRRr4/
+	Radio : 1	Path: QQ/QqQQRRQRrQ/QRRRrD/
+	Edit  : 125	Path: QQ/QqQQRRQRrQ/QRRRr4
+	Radio : 0	Path: QQ/QqQQRRQRrQ/QRRRrD
+	Text  : プリロール時間	Path: QQ/QqQQRRQRrQ/QRRRsK
+	Edit  : 2	Path: QQ/QqQQRRQRrQ/QRRRs4/
+	Radio : 1	Path: QQ/QqQQRRQRrQ/QRRRsD
+	Edit  : 20	Path: QQ/QqQQRRQRrQ/QRRRs4
+	Radio : 0	Path: QQ/QqQQRRQRrQ/QRRRsD/
+	Text  : ポストロール時間	Path: QQ/QqQQRRQRrQ/QRRRvK
+	Edit  : 2	Path: QQ/QqQQRRQRrQ/QRRRv4
+	Radio : 1	Path: QQ/QqQQRRQRrQ/QRRRvD
+	Edit  : 20	Path: QQ/QqQQRRQRrQ/QRRRv4/
+	Radio : 0	Path: QQ/QqQQRRQRrQ/QRRRvD/
+	Text  : オーディオをサブフレーム単位でナッジ	Path: QQ/QqQQRRQRrQ/QRRRqK
+	Edit  : 5	Path: QQ/QqQQRRQRrQ/QRRRq4
+	Radio : 1	Path: QQ/QqQQRRQRrQ/QRRRqD
+	Edit  : 10	Path: QQ/QqQQRRQRrQ/QRRRq4/
+	Radio : 0	Path: QQ/QqQQRRQRrQ/QRRRqD/
+	Text  : ハンドルのデフォルト値	Path: QQ/QqQQRRQRrQ/QRRKq
+	Edit  : 24	Path: QQ/QqQQRRQRrQ/QRRRw4
+	Text  : フレーム	Path: QQ/QqQQRRQRrQ/QRRRwK
+	Text  : ファストナッジのデフォルト値	Path: QQ/QqQQRRQRrQ/QRRK
+	Edit  : 5	Path: QQ/QqQQRRQRrQ/QRRR4
+	Text  : フレーム	Path: QQ/QqQQRRQRrQ/QRRRK
+	Text  : 再生ヘッドの影の長さ（前）	Path: QQ/QqQQRRQRrQ/QRRKr
+	Edit  : 5	Path: QQ/QqQQRRQRrQ/QRRR/4
+	Text  : フレーム	Path: QQ/QqQQRRQRrQ/QRRR/K
+	Text  : 再生ヘッドの影の長さ（後）	Path: QQ/QqQQRRQRrQ/QRRK/
+	Edit  : 5	Path: QQ/QqQQRRQRrQ/QRRRx4
+	Text  : フレーム	Path: QQ/QqQQRRQRrQ/QRRRxK
+	Check : 1,Automatically switch to single viewer mode when opening trim editor	Path: QQ/QqQQRRQRrQ/QRR2z
+	Check : 0,タイムラインオーバーレイで最後に実行した編集方法を記憶	Path: QQ/QqQQRRQRrQ/QRR2qr
+	Check : 0,タイムコード表示を24時間に制限	Path: QQ/QqQQRRQRrQ/QRR2/
+	Check : 0,イン点とアウト点へのペーストを優先	Path: QQ/QqQQRRQRrQ/QRR2v
+	Check : 0,マスタータイムラインと現在のフレームを同期	Path: QQ/QqQQRRQRrQ/QRR2w
+	Check : 0,タイムラインのギャップにオフライン参照を表示	Path: QQ/QqQQRRQRrQ/QRR2x
+	Check : 0,コンフォームしていない編集にオフライン参照を表示	Path: QQ/QqQQRRQRrQ/QRR2q
+	Check : 0,カスタムセーフエリアのオーバーレイを使用	Path: QQ/QqQQRRQRrQ/QRR2
+	Check : 1,Retain sync and avoid overwrites with ripple edits	Path: QQ/QqQQRRQRrQ/QRR2r
+	Check : 0,オーディオ編集をフレームの境界線に揃える	Path: QQ/QqQQRRQRrQ/QRR2s
+	Check : 1,読み込み時にクリップをマルチモノとして設定	Path: QQ/QqQQRRQRrQ/QRR2t
+	Check : 0,メディアプールのオーディオ同期を第一タイムコードマッチに限定	Path: QQ/QqQQRRQRrQ/QRR2u
+    [テキスト]
+	Check : 0,特定のフォントのみ表示	Path: QQ/QqQQRRQRsQ/QR2
+    [デフォルトフェード]
+	Text  : フェードイン	Path: QQ/QqQQRRQR/Q/QRQQK
+	Combo : 	Path: QQ/QqQQRRQR/Q/QRQQ3
+	Text  : フェードアウト	Path: QQ/QqQQRRQR/Q/QRQQqK
+	Combo : 	Path: QQ/QqQQRRQR/Q/QRQQq3
+	Text  : クロスフェード	Path: QQ/QqQQRRQR/Q/QRQQ/K
+	Combo : 	Path: QQ/QqQQRRQR/Q/QRQQ/Q3
+	Combo : 	Path: QQ/QqQQRRQR/Q/QRQQ/Q3/
+	Radio : 0	Path: QQ/QqQQRRQR/Q/QRQ/D
+	Radio : 0	Path: QQ/QqQQRRQR/Q/QRQ/Dq
+	Radio : 1	Path: QQ/QqQQRRQR/Q/QRQ/D/
+[カラー]	QQ/QqQ87t
+    [一般設定]
+	Check : 0,マスターリセット時にRGBバランスを維持	Path: QQ/QqQQRRQRQ/QRRQQ2r
+	Check : 1,参照スチル表示時にエッジをラップアラウンド	Path: QQ/QqQQRRQRQ/QRRQQ2t
+	Check : 0,Power Windowの境界線を強調	Path: QQ/QqQQRRQRQ/QRRQQ2s
+	Check : 0,ハイライト機能で高コントラストの白黒マットを表示	Path: QQ/QqQQRRQRQ/QRRQQ2q
+	Check : 0,次の編集に移動するコマンドで最上位のクリップを選択	Path: QQ/QqQQRRQRQ/QRRQQ2
+	Check : 1,「前のノード」＆「次のノード」でコレクターにのみ移動	Path: QQ/QqQQRRQRQ/QRRQQ2x
+	Check : 0,ノード追加時にノード番号を維持	Path: QQ/QqQQRRQRQ/QRRQQ2/
+	Check : 0,コピー＆ペーストを常に選択したノード間で実行	Path: QQ/QqQQRRQRQ/QRRQQ2u
+	Check : 0,レガシーの自動カラー機能を使用	Path: QQ/QqQQRRQRQ/QRRQQ2w
+	Check : 0,レガシーのショットマッチ機能を使用	Path: QQ/QqQQRRQRQ/QRRQQ2v
+	Text  : ツール背景のヒストグラム	Path: QQ/QqQQRRQRQ/QRRQQK
+	Combo : 入力	Path: QQ/QqQQRRQRQ/QRRQQQ3
+	Text  : クリップのキューポイント	Path: QQ/QqQQRRQRQ/QRRQK
+	Edit  : 0	Path: QQ/QqQQRRQRQ/QRRQR4
+	Text  : フレーム目に設定（カラーページ）	Path: QQ/QqQQRRQRQ/QRRQRK
+	Text  : 分割スクリーンの「隣のクリップ」の数	Path: QQ/QqQQRRQRQ/QRRQK/
+	Combo : 3	Path: QQ/QqQQRRQRQ/QRRQQq3
+	Text  : クリップの切り替え時	Path: QQ/QqQQRRQRQ/QRRQQrK
+	Radio : 1	Path: QQ/QqQQRRQRQ/QRRQQrDr
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRRQQrDq
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRRQQrD
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRRQQrD/
+	Text  : カラーピッカー	Path: QQ/QqQQRRQRQ/QRRQQ/K
+	Radio : 1	Path: QQ/QqQQRRQRQ/QRRQQ/D
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRRQQ/D/
+    [リップルモード]
+	Text  : ターゲットクリップの設定	Path: QQ/QqQQRRQRqQ/QRRK
+	Radio : 1	Path: QQ/QqQQRRQRqQ/QRRD
+	Radio : 0	Path: QQ/QqQQRRQRqQ/QRRDq
+	Radio : 0	Path: QQ/QqQQRRQRqQ/QRRDr
+	Radio : 0	Path: QQ/QqQQRRQRqQ/QRRD/
+    [プリンターライト ステップキャリブレーション]
+	Text  : ラボ向け濃度	Path: QQ/QqQQRRQR/Q/QRQK
+	Spin  : 25.00	Path: QQ/QqQQRRQR/Q/QRQG
+	Text  : 赤	Path: QQ/QqQQRRQR/Q/QRQKq
+	Spin  : 25.00	Path: QQ/QqQQRRQR/Q/QRQGq
+	Text  : 緑	Path: QQ/QqQQRRQR/Q/QRQKr
+	Spin  : 25.00	Path: QQ/QqQQRRQR/Q/QRQG/
+	Text  : 青	Path: QQ/QqQQRRQR/Q/QRQK/
+	Text  : 増加濃度	Path: QQ/QqQQRRQR/Q/QRQqKr
+	Spin  : 1.00	Path: QQ/QqQQRRQR/Q/QRQqGq
+	Text  : 赤	Path: QQ/QqQQRRQR/Q/QRQqKq
+	Spin  : 1.00	Path: QQ/QqQQRRQR/Q/QRQqG
+	Text  : 緑	Path: QQ/QqQQRRQR/Q/QRQqK
+	Spin  : 1.00	Path: QQ/QqQQRRQR/Q/QRQqG/
+	Text  : 青	Path: QQ/QqQQRRQR/Q/QRQqK/
+	Text  : ステップサイズ	Path: QQ/QqQQRRQR/Q/QRQ/Kq
+	Spin  : 1.00	Path: QQ/QqQQRRQR/Q/QRQ/G
+	Text  : 赤	Path: QQ/QqQQRRQR/Q/QRQ/K
+	Spin  : 1.00	Path: QQ/QqQQRRQR/Q/QRQ/Gq
+	Text  : 緑	Path: QQ/QqQQRRQR/Q/QRQ/Kr
+	Spin  : 1.00	Path: QQ/QqQQRRQR/Q/QRQ/G/
+	Text  : 青	Path: QQ/QqQQRRQR/Q/QRQ/K/
+[Fairlight]	QQ/QqQ87u
+    [Video I/O Offset]
+	Text  : ビデオモニターのオフセット	Path: QQ/QqQQRRQRQ/QRQK
+	Combo : 0	Path: QQ/QqQQRRQRQ/QRQ3
+	Text  : フレーム	Path: QQ/QqQQRRQRQ/QRQK/
+	Check : 0,ジョグ＆シャトル中にオフセットを適用	Path: QQ/QqQQRRQRQ/QRQQ2
+    [General Settings]
+	Text  : ループジョグ位置	Path: QQ/QqQQRRQRqQ/QRQK
+	Combo : Centered	Path: QQ/QqQQRRQRqQ/QRQ3
+	Text  : ループジョグ範囲	Path: QQ/QqQQRRQRqQ/QRQK/
+	Text  : 500	Path: QQ/QqQQRRQRqQ/QRQQQK
+	Text  : 	Path: QQ/QqQQRRQRqQ/QRQQQK/
+	Text  : ミリ秒	Path: QQ/QqQQRRQRqQ/QRQQK
+	Check : 0,自動パッチを有効化	Path: QQ/QqQQRRQRqQ/QRQ2
+	Check : 0,選択したトラックをミキサーが追跡	Path: QQ/QqQQRRQRqQ/QRQ2q
+	Check : 1,取り消し履歴にミキサー操作を含める	Path: QQ/QqQQRRQRqQ/QRQ2/
+    [Automation]
+	Text  : グライド時間	Path: QQ/QqQQRRQR/Q/QRK
+	Text  : 250	Path: QQ/QqQQRRQR/Q/QRQQK
+	Text  : 	Path: QQ/QqQQRRQR/Q/QRQQK/
+	Text  : ミリ秒	Path: QQ/QqQQRRQR/Q/QRQK
+	Check : 0,記録モードでプリセットの呼び出しまたはクリップボードへのペーストを有効化	Path: QQ/QqQQRRQR/Q/QR2
+[再生設定]	QQ/QqQ87v
+    [再生設定]
+	Check : 0,ユーザーインターフェースのオーバーレイを非表示	Path: QQ/QqQQRRQRQ/QR2q
+	Check : 0,再生中のインターフェース更新頻度を最小化	Path: QQ/QqQQRRQRQ/QR2/
+	Text  : パフォーマンスモード	Path: QQ/QqQQRRQRQ/QRRK
+	Radio : 1	Path: QQ/QqQQRRQRQ/QRRDq
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRRD
+	Radio : 0	Path: QQ/QqQQRRQRQ/QRRD/
+	Check : 1,サイズ調整を最適化	Path: QQ/QqQQRRQRQ/QR2
+	Check : 1,デコード品質を最適化	Path: QQ/QqQQRRQRQ/QR2r
+	Check : 1,イメージ処理を最適化	Path: QQ/QqQQRRQRQ/QR2s
